@@ -97,6 +97,9 @@ El usuario debe seleccionar una opción e ingresar el monto que desea convertir.
 
 El valor convertido se muestra en pantalla.
 
+<img width="593" height="430" alt="image" src="https://github.com/user-attachments/assets/71a902be-f8d6-40b3-a7fa-a85e7f7780d2" />
+
+
 ---
 
 # Nota
